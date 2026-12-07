@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "grounded-body",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+
+  // Pages, CSS, JS and images. The Worker runs first so it can add the
+  // shared header/footer and protect /partials.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+
+  // Leads database: a SQLite-backed Durable Object. Created automatically on deploy.
+  "durable_objects": {
+    "bindings": [{ "name": "LEADS", "class_name": "LeadStore" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LeadStore"] }],
+
+  // Lets the Worker bundle the guide PDF (kept out of the public folder).
+  "rules": [{ "type": "Data", "globs": ["**/*.pdf"], "fallthrough": true }],
+
+  // Not secret. Set ADMIN_PASS as a *secret* in the Cloudflare dashboard.
+  "vars": { "ADMIN_USER": "Mason" },
+
+  "observability": { "enabled": true }
+}

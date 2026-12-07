@@ -1,12 +1,14 @@
 {
   "name": "grounded-body",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Grounded Body: School of Embodied Education website with lead capture and admin.",
+  "description": "Grounded Body: School of Embodied Education website with lead capture and admin, on Cloudflare Workers.",
   "type": "module",
-  "engines": { "node": ">=22.13" },
   "scripts": {
-    "start": "node --disable-warning=ExperimentalWarning server.js",
-    "dev": "node --watch --disable-warning=ExperimentalWarning server.js"
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
   }
 }
