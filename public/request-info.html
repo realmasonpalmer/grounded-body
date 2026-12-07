@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Info | Grounded Body</title>
+  <meta name="description" content="Request info and get the free Grounded Body program guide.">
+  <meta name="theme-color" content="#92673F">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+{{header}}
+
+<main id="main">
+  <section class="hero page-hero" aria-labelledby="page-title">
+    <div class="container hero-content">
+      <span class="eyebrow">Request info</span>
+      <h1 id="page-title" class="h1">Start with <em>a free guide.</em></h1>
+      <p class="lede">Share a few details and download the Grounded Body guide to our programs, approach and next steps.</p>
+    </div>
+    <svg class="ridges" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+      <path class="r-back" fill="#C9A67F" d="M0 150 C110 118 190 70 300 92 C420 116 470 40 590 34 C700 28 760 96 860 110 C980 126 1040 70 1150 66 C1260 62 1350 104 1440 90 V260 H0Z"/>
+      <path class="r-mid" fill="#6E4B2A" d="M0 190 C140 150 230 150 340 168 C470 188 540 120 660 118 C790 116 850 190 980 196 C1100 200 1200 150 1320 156 C1370 158 1410 168 1440 176 V260 H0Z"/>
+      <path fill="#FAF5EA" d="M0 232 C180 214 330 226 500 222 C700 218 860 238 1040 228 C1200 220 1330 222 1440 226 V260 H0Z"/>
+    </svg>
+  </section>
+
+  <div class="container request-wrap">
+    <div class="request-grid">
+      <!-- Guide preview -->
+      <div class="guide-side">
+        <div class="guide-cover" aria-hidden="true">
+          <svg class="gc-mark" viewBox="215 205 1081 632" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M215 825 L542 407 L628 515 L858 217 L1296 825 Z M407 822 L714 552 L865 273 L794 580 L595 822 Z"/></svg>
+          <div class="sun"></div>
+          <svg class="ridges" viewBox="0 0 300 200" preserveAspectRatio="none"><path fill="#C9A67F" d="M0 110 L70 60 L130 95 L210 30 L300 90 V200 H0Z"/><path fill="#6E4B2A" d="M0 150 L90 115 L170 140 L240 110 L300 130 V200 H0Z"/></svg>
+          <span class="gc-label">Free program guide</span>
+          <span class="gc-title">The Grounded Body Guide</span>
+        </div>
+        <ul class="guide-points">
+          <li><span class="gp-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3 3 7-7"/></svg></span><div><strong>All three program paths</strong><span class="muted">Massage therapy, meditation, and somatic coaching and education.</span></div></li>
+          <li><span class="gp-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3 3 7-7"/></svg></span><div><strong>Format, dates and next steps</strong><span class="muted">What a week of study looks like and how to apply.</span></div></li>
+          <li><span class="gp-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3 3 7-7"/></svg></span><div><strong>Our approach to somatic education</strong><span class="muted">The four principles behind everything we teach.</span></div></li>
+        </ul>
+      </div>
+
+      <!-- Form -->
+      <div class="form-card" id="request">
+        <div id="form-view">
+          <h2>Where should we send it?</h2>
+          <p class="form-intro">Takes 30 seconds. Your guide downloads right away.</p>
+          <span class="chip interest-note" id="interest-note"><span class="dot"></span><span id="interest-label"></span></span>
+
+          <form class="form" id="request-form" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Jordan Rivera" required maxlength="100" aria-describedby="name-error">
+              <p class="field-error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567" required maxlength="25" aria-describedby="phone-error">
+              <p class="field-error" id="phone-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="160" aria-describedby="email-error">
+              <p class="field-error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" name="interest" id="interest">
+            <input type="hidden" name="source" id="source">
+            <button class="btn btn-ginger btn-lg" type="submit" id="submit-btn">Send me the guide <span class="arrow" aria-hidden="true">&rarr;</span></button>
+            <p class="form-status" id="form-status" role="alert"></p>
+            <p class="fine-print">By requesting info, you agree that Grounded Body may contact you about programs. We never sell your information.</p>
+          </form>
+        </div>
+
+        <div class="success" id="success-view" hidden tabindex="-1">
+          <div class="success-badge" aria-hidden="true">
+            <svg viewBox="215 205 1081 632" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M215 825 L542 407 L628 515 L858 217 L1296 825 Z M407 822 L714 552 L865 273 L794 580 L595 822 Z"/></svg>
+          </div>
+          <h2>You're in, <span id="success-name">friend</span>.</h2>
+          <p>Your guide is ready. We'll be in touch soon to answer any questions.</p>
+          <a class="btn btn-ginger btn-lg" id="download-btn" href="/download/guide">
+            <svg viewBox="0 0 20 20" width="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download the guide (PDF)
+          </a>
+          <div class="next-links">
+            <a class="link-arrow" href="/programs">Browse programs <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="link-arrow" href="/about">Meet the school <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+{{footer}}
+<script src="/js/main.js" defer></script>
+</body>
+</html>

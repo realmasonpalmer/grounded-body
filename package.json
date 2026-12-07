@@ -1,0 +1,12 @@
+{
+  "name": "grounded-body",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Grounded Body: School of Embodied Education website with lead capture and admin.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server.js"
+  }
+}
